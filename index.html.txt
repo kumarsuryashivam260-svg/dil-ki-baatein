@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dil Ki Baatein</title>
+
+<style>
+
+body{
+background:black;
+color:white;
+font-family:Arial;
+}
+
+header{
+background:red;
+padding:15px;
+text-align:center;
+font-size:30px;
+}
+
+nav{
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+}
+
+.search{
+text-align:center;
+margin:20px;
+}
+
+.search input{
+width:60%;
+padding:10px;
+}
+
+.card{
+background:#111;
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+
+button{
+background:red;
+color:white;
+border:none;
+padding:8px 12px;
+margin:5px;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Dil Ki Baatein ❤️
+<br>
+<small>Jahan alfaaz dil se nikalte hain</small>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Shayari</a>
+<a href="#">Blog</a>
+<a href="#">Categories</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="search">
+<input type="text" placeholder="Search Shayari...">
+</div>
+
+<div class="card">
+<h2>Love Shayari</h2>
+<p>
+Dil ki gehraiyon mein
+tera hi naam likha hai,
+ye mohabbat nahi to
+aur kya hai.
+</p>
+
+<button>Like</button>
+<button>Comment</button>
+<button>Share</button>
+<button>Save</button>
+</div>
+
+<footer>
+© 2026 Dil Ki Baatein
+</footer>
+
+</body>
+</html>
